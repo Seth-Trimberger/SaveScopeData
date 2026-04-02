@@ -1,0 +1,5 @@
+test
+C:\Users\ytoyoda\Documents\test
+TCPIP0::localhost::751::SOCKET
+TCPIP0::localhost::751::SOCKET
+TCPIP0::localhost::751::SOCKET

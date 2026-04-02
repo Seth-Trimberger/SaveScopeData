@@ -1,0 +1,4 @@
+﻿  MyForm.cpp
+X:\Yoshi\Computer codes\SaveScopeData\MyForm.cpp(170,10): warning C4101: 'tmp': unreferenced local variable
+X:\Yoshi\Computer codes\SaveScopeData\MyForm.cpp(169,11): warning C4101: 'cnt': unreferenced local variable
+X:\Yoshi\Computer codes\SaveScopeData\MyForm.cpp(169,16): warning C4101: 'ret': unreferenced local variable

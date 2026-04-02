@@ -1,0 +1,3 @@
+C:\Users\seth.trimberger\Documents\SaveScopeData\SaveScopeData\x64\Debug\SetPDVScope.vcxproj.AssemblyReference.cache
+C:\Users\seth.trimberger\Documents\SaveScopeData\SaveScopeData\x64\Debug\SetPDVScope.MyForm.resources
+C:\Users\seth.trimberger\Documents\SaveScopeData\SaveScopeData\x64\Debug\SetPDVScope.vcxproj.GenerateResource.cache

@@ -1,0 +1,42 @@
+  SetPDVScope.MyForm.resources - Embedded, ContainedInManifestFile, 
+ImageRuntimeVersion: v4.0.30319
+Assembly SaveScopeData, Version=0.0.*, Culture=Invariant Language (Invariant Country): 
+	hash=SHA1, flags=PublicKey
+Assembly mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Data, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a: 
+	hash=None, flags=None
+Assembly System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Xml, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Class SetPDVScope.MyForm: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :System.Windows.Forms.Form
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    System.Windows.Forms.Button statBt1 : Public
+    System.Windows.Forms.Button statBt2 : Public
+    System.Windows.Forms.Button statBt3 : Public
+    System.Windows.Forms.Label l1 : Public
+    System.Windows.Forms.Label l2 : Public
+    System.Windows.Forms.Label l3 : Public
+    System.Windows.Forms.Label l4 : Public
+    System.Windows.Forms.Label l5 : Public
+    System.Windows.Forms.Button statBt4 : Public
+    System.Windows.Forms.Button statBt5 : Public
+Class fakeServer: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    SetPDVScope.MyForm pForm : Public
+    System.Net.Sockets.TcpListener tcpListener : Public
+    System.Threading.Thread listenthread : Public
+    UInt16 port : Public
+    Int32 mode : Public
+    Int32 isArmed : Public
+  Methods:
+    listenForClients(): PrivateScope, Public, HideBySig
+    handleClientComm(Object): PrivateScope, Public, HideBySig

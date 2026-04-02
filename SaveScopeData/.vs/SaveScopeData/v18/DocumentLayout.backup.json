@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\seth.trimberger\\Documents\\SaveScopeData\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1BE73B7B-C628-44E4-A8F7-32B8ACBB630C}|SetPDVScope.vcxproj|C:\\Users\\seth.trimberger\\Documents\\SaveScopeData\\MyForm.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1BE73B7B-C628-44E4-A8F7-32B8ACBB630C}|SetPDVScope.vcxproj|solutionrelative:MyForm.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BE73B7B-C628-44E4-A8F7-32B8ACBB630C}|SetPDVScope.vcxproj|C:\\Users\\seth.trimberger\\Documents\\SaveScopeData\\fakeServer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1BE73B7B-C628-44E4-A8F7-32B8ACBB630C}|SetPDVScope.vcxproj|solutionrelative:fakeServer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MyForm.cpp",
+              "DocumentMoniker": "C:\\Users\\seth.trimberger\\Documents\\SaveScopeData\\MyForm.cpp",
+              "RelativeDocumentMoniker": "MyForm.cpp",
+              "ToolTip": "C:\\Users\\seth.trimberger\\Documents\\SaveScopeData\\MyForm.cpp",
+              "RelativeToolTip": "MyForm.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-26T23:09:31.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "fakeServer.cpp",
+              "DocumentMoniker": "C:\\Users\\seth.trimberger\\Documents\\SaveScopeData\\fakeServer.cpp",
+              "RelativeDocumentMoniker": "fakeServer.cpp",
+              "ToolTip": "C:\\Users\\seth.trimberger\\Documents\\SaveScopeData\\fakeServer.cpp",
+              "RelativeToolTip": "fakeServer.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-26T23:09:31.962Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

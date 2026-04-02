@@ -1,0 +1,22 @@
+﻿  fakeServer.cpp
+  MyForm.cpp
+C:\Users\seth.trimberger\Documents\SaveScopeData\fakeServer.cpp(42,20): warning C4101: 'vPOS': unreferenced local variable
+C:\Users\seth.trimberger\Documents\SaveScopeData\fakeServer.cpp(41,17): warning C4101: 'hPOS': unreferenced local variable
+C:\Users\seth.trimberger\Documents\SaveScopeData\fakeServer.cpp(42,9): warning C4101: 'hSCA': unreferenced local variable
+C:\Users\seth.trimberger\Documents\SaveScopeData\MyForm.cpp(170,10): warning C4101: 'tmp': unreferenced local variable
+C:\Users\seth.trimberger\Documents\SaveScopeData\MyForm.cpp(169,11): warning C4101: 'cnt': unreferenced local variable
+C:\Users\seth.trimberger\Documents\SaveScopeData\MyForm.cpp(169,16): warning C4101: 'ret': unreferenced local variable
+  Oscope.cpp
+C:\Users\seth.trimberger\Documents\SaveScopeData\Oscope.cpp(26,10): warning C4101: 'tmp': unreferenced local variable
+C:\Users\seth.trimberger\Documents\SaveScopeData\Oscope.cpp(25,11): warning C4101: 'cnt': unreferenced local variable
+C:\Users\seth.trimberger\Documents\SaveScopeData\Oscope.cpp(25,16): warning C4101: 'ret': unreferenced local variable
+C:\Users\seth.trimberger\Documents\SaveScopeData\Oscope.cpp(146,10): warning C4101: 'num1': unreferenced local variable
+C:\Users\seth.trimberger\Documents\SaveScopeData\Oscope.cpp(144,7): warning C4101: 'header': unreferenced local variable
+C:\Users\seth.trimberger\Documents\SaveScopeData\Oscope.cpp(145,7): warning C4101: 'tmp': unreferenced local variable
+C:\Users\seth.trimberger\Documents\SaveScopeData\Oscope.cpp(146,17): warning C4101: 'num2': unreferenced local variable
+C:\Users\seth.trimberger\Documents\SaveScopeData\Oscope.cpp(146,24): warning C4101: 'headStr': unreferenced local variable
+C:\Users\seth.trimberger\Documents\SaveScopeData\Oscope.cpp(143,6): warning C4101: 'headchar': unreferenced local variable
+  .NETFramework,Version=v4.7.2.AssemblyAttributes.cpp
+  Generating Code...
+  fakeServer.obj : MSIL module encountered; incremental linking is disabled for MSIL; performing full link
+  SetPDVScope.vcxproj -> C:\Users\seth.trimberger\Documents\SaveScopeData\x64\Debug\SaveScopeData.exe

@@ -1,0 +1,5 @@
+test
+\\134.121.142.5\isp\public\PDV analysis program\Scope Control
+TCPIP0::10.150.1.211::inst0::INSTR
+TCPIP0::10.150.1.208::inst0::INSTR
+TCPIP0::10.150.1.209::inst0::INSTR
